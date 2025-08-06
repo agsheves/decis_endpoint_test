@@ -1,5 +1,26 @@
 ** This is a work in progress **
 
+# Test app
+
+Use the ```app.py``` to quickly test the connection while the docs are being written. This utilizes your logon credentials and a local Gradio chat window to test the endpoint.
+
+*Ensure you add a ```.env``` file to your local verion and add your username and password:*
+
+```
+# .env contents
+
+
+anvil_user=YOUR_USERNAME
+anvil_password=YOUR_PASSWORD
+
+# Ensure there are no spaces between the variable name, = sign, and value
+
+
+```
+
+---
+
+
 # Decis Agents API
 
 Decis users can access the agents and other Decis functions via an API endpoint. This is designed to act as a turn- or function-based programmatic interface for request and is different from the [country data API](https://github.com/agsheves/Decis-Country-Data-API/blob/main/README.md), which creates a data feed.
